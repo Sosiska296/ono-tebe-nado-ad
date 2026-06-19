@@ -1,1 +1,1 @@
-# ono-tebe-nado-git@github.com:LiLiPuTiK1/ono-tebe-nado-.git
+# ono-tebe-nado-git@github.com:Sosiska296/ono-tebe-nado-.git
